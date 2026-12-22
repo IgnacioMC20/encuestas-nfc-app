@@ -1,0 +1,4 @@
+ALTER TABLE "Tenant"
+ADD CONSTRAINT "Tenant_activeFormId_fkey"
+FOREIGN KEY ("activeFormId") REFERENCES "Form"("id")
+ON DELETE RESTRICT ON UPDATE CASCADE;

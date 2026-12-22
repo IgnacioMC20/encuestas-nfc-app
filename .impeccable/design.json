@@ -1,0 +1,505 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-20T19:39:49.000Z",
+  "title": "Design System: Encuestas NFC",
+  "extensions": {
+    "colorMeta": {
+      "landing-blue": {
+        "role": "primary",
+        "displayName": "Azul de portada",
+        "tonalRamp": [
+          "oklch(15% 0.225 264)",
+          "oklch(26% 0.225 264)",
+          "oklch(38% 0.225 264)",
+          "oklch(49% 0.225 264)",
+          "oklch(61% 0.225 264)",
+          "oklch(72% 0.225 264)",
+          "oklch(84% 0.225 264)",
+          "oklch(95% 0.225 264)"
+        ]
+      },
+      "landing-active": {
+        "role": "primary",
+        "displayName": "Azul activo de portada",
+        "tonalRamp": [
+          "oklch(15% 0.185 264)",
+          "oklch(26% 0.185 264)",
+          "oklch(38% 0.185 264)",
+          "oklch(49% 0.185 264)",
+          "oklch(61% 0.185 264)",
+          "oklch(72% 0.185 264)",
+          "oklch(84% 0.185 264)",
+          "oklch(95% 0.185 264)"
+        ]
+      },
+      "landing-tint": {
+        "role": "neutral",
+        "displayName": "Azul pálido de portada",
+        "tonalRamp": [
+          "oklch(15% 0.015 261)",
+          "oklch(26% 0.015 261)",
+          "oklch(38% 0.015 261)",
+          "oklch(49% 0.015 261)",
+          "oklch(61% 0.015 261)",
+          "oklch(72% 0.015 261)",
+          "oklch(84% 0.015 261)",
+          "oklch(95% 0.015 261)"
+        ]
+      },
+      "landing-paper": {
+        "role": "neutral",
+        "displayName": "Papel de portada",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "landing-ink": {
+        "role": "neutral",
+        "displayName": "Tinta de portada",
+        "tonalRamp": [
+          "oklch(15% 0.054 262)",
+          "oklch(26% 0.054 262)",
+          "oklch(38% 0.054 262)",
+          "oklch(49% 0.054 262)",
+          "oklch(61% 0.054 262)",
+          "oklch(72% 0.054 262)",
+          "oklch(84% 0.054 262)",
+          "oklch(95% 0.054 262)"
+        ]
+      },
+      "landing-muted": {
+        "role": "neutral",
+        "displayName": "Texto secundario de portada",
+        "tonalRamp": [
+          "oklch(15% 0.049 260)",
+          "oklch(26% 0.049 260)",
+          "oklch(38% 0.049 260)",
+          "oklch(49% 0.049 260)",
+          "oklch(61% 0.049 260)",
+          "oklch(72% 0.049 260)",
+          "oklch(84% 0.049 260)",
+          "oklch(95% 0.049 260)"
+        ]
+      },
+      "landing-rule": {
+        "role": "neutral",
+        "displayName": "Borde de portada",
+        "tonalRamp": [
+          "oklch(15% 0.024 260)",
+          "oklch(26% 0.024 260)",
+          "oklch(38% 0.024 260)",
+          "oklch(49% 0.024 260)",
+          "oklch(61% 0.024 260)",
+          "oklch(72% 0.024 260)",
+          "oklch(84% 0.024 260)",
+          "oklch(95% 0.024 260)"
+        ]
+      },
+      "ui-accent": {
+        "role": "primary",
+        "displayName": "Verde de interfaz",
+        "tonalRamp": [
+          "oklch(15% 0.086 167)",
+          "oklch(26% 0.086 167)",
+          "oklch(38% 0.086 167)",
+          "oklch(49% 0.086 167)",
+          "oklch(61% 0.086 167)",
+          "oklch(72% 0.086 167)",
+          "oklch(84% 0.086 167)",
+          "oklch(95% 0.086 167)"
+        ]
+      },
+      "ui-accent-hover": {
+        "role": "primary",
+        "displayName": "Verde activo",
+        "tonalRamp": [
+          "oklch(15% 0.073 169)",
+          "oklch(26% 0.073 169)",
+          "oklch(38% 0.073 169)",
+          "oklch(49% 0.073 169)",
+          "oklch(61% 0.073 169)",
+          "oklch(72% 0.073 169)",
+          "oklch(84% 0.073 169)",
+          "oklch(95% 0.073 169)"
+        ]
+      },
+      "ui-page-ground": {
+        "role": "neutral",
+        "displayName": "Fondo de página",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "ui-ground": {
+        "role": "neutral",
+        "displayName": "Fondo del producto",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "ui-surface": {
+        "role": "neutral",
+        "displayName": "Superficie",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "ui-ink": {
+        "role": "neutral",
+        "displayName": "Tinta de interfaz",
+        "tonalRamp": [
+          "oklch(15% 0.009 159)",
+          "oklch(26% 0.009 159)",
+          "oklch(38% 0.009 159)",
+          "oklch(49% 0.009 159)",
+          "oklch(61% 0.009 159)",
+          "oklch(72% 0.009 159)",
+          "oklch(84% 0.009 159)",
+          "oklch(95% 0.009 159)"
+        ]
+      },
+      "ui-muted": {
+        "role": "neutral",
+        "displayName": "Texto secundario de interfaz",
+        "tonalRamp": [
+          "oklch(15% 0.014 153)",
+          "oklch(26% 0.014 153)",
+          "oklch(38% 0.014 153)",
+          "oklch(49% 0.014 153)",
+          "oklch(61% 0.014 153)",
+          "oklch(72% 0.014 153)",
+          "oklch(84% 0.014 153)",
+          "oklch(95% 0.014 153)"
+        ]
+      },
+      "ui-line": {
+        "role": "neutral",
+        "displayName": "Separador",
+        "tonalRamp": [
+          "oklch(15% 0.01 131)",
+          "oklch(26% 0.01 131)",
+          "oklch(38% 0.01 131)",
+          "oklch(49% 0.01 131)",
+          "oklch(61% 0.01 131)",
+          "oklch(72% 0.01 131)",
+          "oklch(84% 0.01 131)",
+          "oklch(95% 0.01 131)"
+        ]
+      },
+      "ui-input-line": {
+        "role": "neutral",
+        "displayName": "Borde de campo",
+        "tonalRamp": [
+          "oklch(15% 0.015 142)",
+          "oklch(26% 0.015 142)",
+          "oklch(38% 0.015 142)",
+          "oklch(49% 0.015 142)",
+          "oklch(61% 0.015 142)",
+          "oklch(72% 0.015 142)",
+          "oklch(84% 0.015 142)",
+          "oklch(95% 0.015 142)"
+        ]
+      },
+      "ui-button-ink": {
+        "role": "neutral",
+        "displayName": "Texto de acción secundaria",
+        "tonalRamp": [
+          "oklch(15% 0.022 153)",
+          "oklch(26% 0.022 153)",
+          "oklch(38% 0.022 153)",
+          "oklch(49% 0.022 153)",
+          "oklch(61% 0.022 153)",
+          "oklch(72% 0.022 153)",
+          "oklch(84% 0.022 153)",
+          "oklch(95% 0.022 153)"
+        ]
+      },
+      "ui-choice-selected": {
+        "role": "secondary",
+        "displayName": "Fondo de selección",
+        "tonalRamp": [
+          "oklch(15% 0.021 152)",
+          "oklch(26% 0.021 152)",
+          "oklch(38% 0.021 152)",
+          "oklch(49% 0.021 152)",
+          "oklch(61% 0.021 152)",
+          "oklch(72% 0.021 152)",
+          "oklch(84% 0.021 152)",
+          "oklch(95% 0.021 152)"
+        ]
+      },
+      "ui-error-ground": {
+        "role": "tertiary",
+        "displayName": "Fondo de error",
+        "tonalRamp": [
+          "oklch(15% 0.009 34)",
+          "oklch(26% 0.009 34)",
+          "oklch(38% 0.009 34)",
+          "oklch(49% 0.009 34)",
+          "oklch(61% 0.009 34)",
+          "oklch(72% 0.009 34)",
+          "oklch(84% 0.009 34)",
+          "oklch(95% 0.009 34)"
+        ]
+      },
+      "ui-error-ink": {
+        "role": "tertiary",
+        "displayName": "Texto de error",
+        "tonalRamp": [
+          "oklch(15% 0.151 29)",
+          "oklch(26% 0.151 29)",
+          "oklch(38% 0.151 29)",
+          "oklch(49% 0.151 29)",
+          "oklch(61% 0.151 29)",
+          "oklch(72% 0.151 29)",
+          "oklch(84% 0.151 29)",
+          "oklch(95% 0.151 29)"
+        ]
+      },
+      "ui-success-ground": {
+        "role": "secondary",
+        "displayName": "Fondo de éxito",
+        "tonalRamp": [
+          "oklch(15% 0.015 152)",
+          "oklch(26% 0.015 152)",
+          "oklch(38% 0.015 152)",
+          "oklch(49% 0.015 152)",
+          "oklch(61% 0.015 152)",
+          "oklch(72% 0.015 152)",
+          "oklch(84% 0.015 152)",
+          "oklch(95% 0.015 152)"
+        ]
+      },
+      "ui-success-ink": {
+        "role": "secondary",
+        "displayName": "Texto de éxito",
+        "tonalRamp": [
+          "oklch(15% 0.085 152)",
+          "oklch(26% 0.085 152)",
+          "oklch(38% 0.085 152)",
+          "oklch(49% 0.085 152)",
+          "oklch(61% 0.085 152)",
+          "oklch(72% 0.085 152)",
+          "oklch(84% 0.085 152)",
+          "oklch(95% 0.085 152)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "landing-display": {
+        "displayName": "Titular de portada",
+        "purpose": "Promesa principal en móvil."
+      },
+      "landing-display-wide": {
+        "displayName": "Titular de portada amplio",
+        "purpose": "Promesa principal desde 48rem."
+      },
+      "landing-headline": {
+        "displayName": "Encabezado de portada",
+        "purpose": "Títulos de sección."
+      },
+      "landing-intro": {
+        "displayName": "Introducción de portada",
+        "purpose": "Texto que acompaña al titular principal."
+      },
+      "landing-action": {
+        "displayName": "Acción de portada",
+        "purpose": "Acción principal de la página pública."
+      },
+      "ui-body": {
+        "displayName": "Texto de interfaz",
+        "purpose": "Lectura en panel y encuesta pública."
+      },
+      "ui-heading": {
+        "displayName": "Título de página",
+        "purpose": "Encabezados del panel."
+      },
+      "ui-action": {
+        "displayName": "Acción de interfaz",
+        "purpose": "Botones primarios y secundarios del panel."
+      },
+      "ui-field-value": {
+        "displayName": "Valor de campo",
+        "purpose": "Texto introducido en campos."
+      },
+      "ui-label": {
+        "displayName": "Etiqueta de interfaz",
+        "purpose": "Etiquetas y acciones compactas."
+      }
+    },
+    "shadows": [
+      {
+        "name": "auth-card",
+        "value": "0 1px 2px 0 var(--ui-shadow)",
+        "purpose": "Separación tenue de la tarjeta centrada de autenticación."
+      }
+    ],
+    "motion": [
+      {
+        "name": "landing-reveal",
+        "value": "650ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Entrada inicial de elementos de portada; desactivada con movimiento reducido."
+      },
+      {
+        "name": "landing-billing-toggle",
+        "value": "260ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Desplazamiento del indicador del periodo de facturación."
+      },
+      {
+        "name": "interface-control",
+        "value": "150ms",
+        "purpose": "Cambios de fondo y borde en controles de interfaz."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "landing-columns",
+        "value": "48rem"
+      },
+      {
+        "name": "landing-plan-heading",
+        "value": "70rem"
+      },
+      {
+        "name": "workspace-mobile",
+        "value": "600px"
+      },
+      {
+        "name": "workspace-editor",
+        "value": "800px"
+      },
+      {
+        "name": "workspace-filters",
+        "value": "950px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Acción principal de portada",
+      "kind": "button",
+      "refersTo": "landing-action",
+      "description": "Enlace azul que inicia el registro o abre el panel.",
+      "html": "<a class=\"ds-landing-action\" href=\"#\">Crear mi primera encuesta <svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"M4 12h16m-7-7 7 7-7 7\"/></svg></a>",
+      "css": ".ds-landing-action{display:inline-flex;align-items:center;justify-content:center;gap:.75rem;min-height:3.25rem;padding:.85rem 1.4rem;border-radius:.625rem;background:#1549d9;color:#fff;font-family:\"Avenir Next\",Avenir,\"Segoe UI\",sans-serif;font-size:clamp(1rem,1.45vw,1.1875rem);font-weight:700;line-height:1.5;text-decoration:none}.ds-landing-action:hover{background:#1036a7}.ds-landing-action:active{background:#101e38}.ds-landing-action:focus-visible{outline:3px solid #1549d9;outline-offset:4px}.ds-landing-action svg{width:1.25rem;flex:none}"
+    },
+    {
+      "name": "Periodo de facturación",
+      "kind": "custom",
+      "refersTo": "landing-period-selected",
+      "description": "Selector mensual o anual con indicador deslizante.",
+      "html": "<div class=\"ds-period\" data-annual=\"false\" role=\"group\" aria-label=\"Periodo de facturación\"><button type=\"button\" aria-pressed=\"true\">Mensual</button><button type=\"button\" aria-pressed=\"false\">Anual</button></div>",
+      "css": ".ds-period{position:relative;isolation:isolate;display:inline-grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.25rem;padding:.25rem;border:1px solid #d7e1f1;border-radius:.75rem;background:#f4f7fd;font-family:\"Avenir Next\",Avenir,\"Segoe UI\",sans-serif}.ds-period:before{content:\"\";position:absolute;z-index:-1;inset:.25rem auto .25rem .25rem;width:calc((100% - .75rem)/2);border-radius:.5rem;background:#1549d9;pointer-events:none;transition:transform 260ms cubic-bezier(.16,1,.3,1)}.ds-period[data-annual=true]:before{transform:translateX(calc(100% + .25rem))}.ds-period button{position:relative;min-height:2.75rem;padding:.5rem 1rem;border:0;border-radius:.5rem;background:transparent;color:#475873;font:inherit;font-weight:600;white-space:nowrap;cursor:pointer}.ds-period button[aria-pressed=true]{color:#fff}.ds-period button:active{opacity:.75}.ds-period button:focus-visible{outline:3px solid #1549d9;outline-offset:4px}"
+    },
+    {
+      "name": "Botón principal de interfaz",
+      "kind": "button",
+      "refersTo": "workspace-button-primary",
+      "description": "Acción primaria del panel y de la encuesta pública.",
+      "html": "<button class=\"ds-ui-primary\" type=\"button\">Guardar</button>",
+      "css": ".ds-ui-primary{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:2.875rem;padding:.65rem 1.1rem;border:1px solid transparent;border-radius:.7rem;background:var(--ui-accent);color:var(--ui-surface);font-family:system-ui,sans-serif;font-size:.875rem;line-height:1.4;font-weight:600;text-align:center;cursor:pointer;transition:background-color 150ms,border-color 150ms}.ds-ui-primary:hover:not(:disabled){background:var(--ui-accent-hover)}.ds-ui-primary:active:not(:disabled){transform:translateY(1px)}.ds-ui-primary:focus-visible{outline:2px solid var(--ui-accent);outline-offset:3px}.ds-ui-primary:disabled{opacity:.5;cursor:default}"
+    },
+    {
+      "name": "Botón secundario de interfaz",
+      "kind": "button",
+      "refersTo": "workspace-button-secondary",
+      "description": "Acción secundaria sobre superficie blanca.",
+      "html": "<button class=\"ds-ui-secondary\" type=\"button\">Cancelar</button>",
+      "css": ".ds-ui-secondary{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:2.875rem;padding:.65rem 1.1rem;border:1px solid var(--ui-input-line);border-radius:.7rem;background:var(--ui-surface);color:var(--ui-button-ink);font-family:system-ui,sans-serif;font-size:.875rem;line-height:1.4;font-weight:600;text-align:center;cursor:pointer;transition:background-color 150ms,border-color 150ms}.ds-ui-secondary:hover:not(:disabled){background:var(--ui-control-hover);border-color:var(--ui-control-hover-line)}.ds-ui-secondary:active:not(:disabled){transform:translateY(1px)}.ds-ui-secondary:focus-visible{outline:2px solid var(--ui-accent);outline-offset:3px}.ds-ui-secondary:disabled{opacity:.5;cursor:default}"
+    },
+    {
+      "name": "Campo de texto de interfaz",
+      "kind": "input",
+      "refersTo": "ui-input",
+      "description": "Campo de una línea con foco y estado de error.",
+      "html": "<label class=\"ds-field\">Correo electrónico<input class=\"ds-input\" type=\"email\" placeholder=\"nombre@ejemplo.com\" aria-invalid=\"false\"></label>",
+      "css": ".ds-field{display:flex;flex-direction:column;gap:.5rem;color:var(--ui-label-ink);font-family:system-ui,sans-serif;font-size:.8125rem;font-weight:550}.ds-input{display:block;width:100%;min-width:0;min-height:2.875rem;padding:.7rem .85rem;border:1px solid var(--ui-input-line);border-radius:.6rem;background:var(--ui-surface);color:var(--ui-ink);font:inherit;font-size:1rem;font-weight:400;line-height:1.45;caret-color:var(--ui-accent)}.ds-input::placeholder{color:var(--ui-muted);opacity:1}.ds-input:focus{border-color:var(--ui-accent)}.ds-input:focus-visible{outline:2px solid var(--ui-accent);outline-offset:3px}.ds-input[aria-invalid=true]{border-color:var(--ui-error-line)}"
+    },
+    {
+      "name": "Tarjeta de acceso",
+      "kind": "card",
+      "refersTo": "auth-card",
+      "description": "Tarjeta centrada para iniciar sesión.",
+      "html": "<section class=\"ds-auth-card\"><a class=\"ds-auth-brand\" href=\"#\">ENCUESTAS NFC</a><h1>Inicia sesión</h1><p>Entra para continuar con tu cuenta.</p><label class=\"ds-auth-label\">Correo electrónico<input class=\"ds-auth-input\" type=\"email\"></label><button class=\"ds-auth-submit\" type=\"button\">Iniciar sesión</button></section>",
+      "css": ".ds-auth-card{width:min(100%,28rem);padding:1.75rem;border:1px solid var(--ui-line);border-radius:1.5rem;background:var(--ui-surface);box-shadow:0 1px 2px 0 var(--ui-shadow);color:var(--ui-ink);font-family:system-ui,sans-serif}.ds-auth-brand{color:var(--ui-accent);font-size:.875rem;font-weight:600;letter-spacing:.025em;text-decoration:none}.ds-auth-card h1{margin:2rem 0 0;font-size:1.875rem;line-height:1.2;font-weight:600;letter-spacing:-.025em}.ds-auth-card p{margin:.5rem 0 2rem;color:var(--ui-muted);font-size:.875rem;line-height:1.5}.ds-auth-label{display:grid;gap:.5rem;color:var(--ui-label-ink);font-size:.875rem;font-weight:500}.ds-auth-input{width:100%;padding:.75rem 1rem;border:1px solid var(--ui-input-line);border-radius:.75rem;background:var(--ui-surface);color:var(--ui-ink);font:inherit;font-size:1rem}.ds-auth-input:focus{border-color:var(--ui-accent);outline:2px solid rgb(6 95 70 / .15);outline-offset:0}.ds-auth-submit{width:100%;margin-top:1.25rem;padding:.875rem 1.25rem;border:0;border-radius:.75rem;background:var(--ui-accent);color:var(--ui-surface);font:inherit;font-weight:600;cursor:pointer}.ds-auth-submit:hover{background:var(--ui-accent-hover)}.ds-auth-submit:focus-visible{outline:2px solid var(--ui-accent);outline-offset:2px}@media(min-width:40rem){.ds-auth-card{padding:2.5rem}}"
+    },
+    {
+      "name": "Navegación del panel",
+      "kind": "nav",
+      "refersTo": "workspace-nav-current",
+      "description": "Enlaces de resultados, encuestas y NFC con una sección activa.",
+      "html": "<nav class=\"ds-workspace-nav\" aria-label=\"Navegación del negocio\"><a href=\"#\" aria-current=\"page\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M4 3v18h17M8 16v-4M13 16V6M18 16V9\"/></svg>Resultados</a><a href=\"#\">Encuestas</a><a href=\"#\">NFC y QR</a></nav>",
+      "css": ".ds-workspace-nav{display:flex;gap:1.75rem;font-family:system-ui,sans-serif}.ds-workspace-nav a{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 0 1rem;border-bottom:2px solid transparent;color:var(--ui-muted);font-size:.9375rem;font-weight:550;text-decoration:none}.ds-workspace-nav a:hover,.ds-workspace-nav a[aria-current=page]{color:var(--ui-accent)}.ds-workspace-nav a[aria-current=page]{border-bottom-color:var(--ui-accent)}.ds-workspace-nav svg{width:1.25rem;height:1.25rem;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.ds-workspace-nav a:focus-visible{outline:2px solid var(--ui-accent);outline-offset:3px}"
+    },
+    {
+      "name": "Hoja de encuesta pública",
+      "kind": "card",
+      "refersTo": "public-survey-card",
+      "description": "Superficie de lectura y envío de una encuesta.",
+      "html": "<main class=\"ds-public-shell\"><div class=\"ds-business\">Cafetería Central</div><form class=\"ds-survey-card\"><h1>¿Cómo fue tu visita?</h1><p>Cuéntanos sobre tu experiencia.</p><button type=\"button\">Enviar respuesta</button></form></main>",
+      "css": ".ds-public-shell{min-height:100vh;padding:2.25rem 1.25rem 1.5rem;background:var(--ui-ground);color:var(--ui-ink);font-family:system-ui,sans-serif;font-size:.9375rem;line-height:1.5}.ds-business{max-width:38rem;margin:0 auto 1.25rem;color:var(--ui-accent);font-size:.875rem;font-weight:650}.ds-survey-card{max-width:38rem;margin:0 auto;padding:2.5rem;border:1px solid var(--ui-line);border-radius:1rem;background:var(--ui-surface)}.ds-survey-card h1{margin:0;font-size:1.75rem;font-weight:650;line-height:1.2;letter-spacing:-.03em}.ds-survey-card p{margin:.85rem 0 0;color:var(--ui-muted);font-size:.9375rem;line-height:1.65}.ds-survey-card button{width:100%;min-height:3.125rem;margin-top:2rem;border:0;border-radius:.7rem;background:var(--ui-accent);color:var(--ui-surface);font:inherit;font-weight:600;cursor:pointer}.ds-survey-card button:hover{background:var(--ui-accent-hover)}.ds-survey-card button:focus-visible{outline:2px solid var(--ui-accent);outline-offset:3px}@media(max-width:600px){.ds-survey-card{padding:1.5rem 1.1rem}.ds-survey-card h1{font-size:1.5rem}}"
+    },
+    {
+      "name": "Opción de escala",
+      "kind": "custom",
+      "refersTo": "survey-choice-selected",
+      "description": "Celda seleccionable para una respuesta de escala.",
+      "html": "<label class=\"ds-answer\"><input type=\"radio\" name=\"rating\" checked><span>5</span></label>",
+      "css": ".ds-answer{position:relative;min-width:0;cursor:pointer;font-family:system-ui,sans-serif}.ds-answer input{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.ds-answer>span{display:flex;align-items:center;justify-content:center;min-height:2.875rem;padding:.6rem .1rem;border:1px solid var(--ui-choice-line);border-radius:.6rem;color:var(--ui-choice-ink);font-size:.9375rem;font-variant-numeric:tabular-nums;transition:background-color 150ms,border-color 150ms}.ds-answer:hover>span{border-color:var(--ui-accent);background:var(--ui-choice-hover)}.ds-answer input:checked+span{border-color:var(--ui-accent);background:var(--ui-choice-selected);color:var(--ui-accent);font-weight:650}.ds-answer input:focus-visible+span{outline:2px solid var(--ui-accent);outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Pregunta y respuesta",
+    "overview": "La portada presenta el servicio con titulares Avenir, azul intenso, una imagen principal y ejemplos de planes con fondos graduales. El ritmo es abierto y expresivo, pero mantiene la acción y la información de producto fáciles de localizar.\n\nEl panel, el acceso y la encuesta pública comparten una interfaz más sobria: sistema-ui, verde como acento funcional, fondos neutros claros, superficies blancas y bordes suaves. La separación de estos dos lenguajes forma parte de la identidad existente; el azul de la portada no se extiende al trabajo diario.",
+    "keyCharacteristics": [
+      "La portada combina titulares grandes, azul y gradientes limitados a las tarjetas de planes.",
+      "Las superficies de producto priorizan lectura, navegación y estados visibles.",
+      "Controles sencillos con foco, selección y validación claramente marcados."
+    ],
+    "rules": [
+      {
+        "name": "The Surface Boundary Rule",
+        "body": "Conserva el azul y la tipografía Avenir en la portada. Usa el sistema verde-neutral para el panel, la autenticación y las encuestas públicas.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do: conserva la separación entre la identidad de la landing y las superficies del producto.",
+      "Do: mantén un indicador de foco visible en acciones y campos.",
+      "Do: combina el color con borde, texto, icono o peso tipográfico para comunicar estados."
+    ],
+    "donts": [
+      "Don't: lleves el azul y la tipografía de la portada al panel, la autenticación o la encuesta pública.",
+      "Don't: dependas de sombras para dar jerarquía a las tarjetas del panel o las encuestas.",
+      "Don't: presentes una respuesta de ejemplo de la portada como testimonio."
+    ]
+  }
+}

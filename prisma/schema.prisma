@@ -1,0 +1,206 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum MembershipRole {
+  OWNER
+  ADMIN
+  VIEWER
+}
+
+enum FormStatus {
+  DRAFT
+  PUBLISHED
+  ARCHIVED
+}
+
+model Tenant {
+  id             String        @id @default(uuid()) @db.Uuid
+  name           String
+  slug           String        @unique
+  activeFormId   String?       @db.Uuid
+  createdAt      DateTime      @default(now())
+  memberships    Membership[]
+  forms          Form[]
+  activeForm     Form?         @relation("ActiveTenantForm", fields: [activeFormId], references: [id], onDelete: Restrict)
+  activeSessions AuthSession[] @relation("ActiveTenant")
+}
+
+model User {
+  id                     String                 @id @default(uuid()) @db.Uuid
+  email                  String                 @unique
+  passwordHash           String?
+  emailVerifiedAt        DateTime?
+  createdAt              DateTime               @default(now())
+  memberships            Membership[]
+  sessions               AuthSession[]
+  emailVerificationTokens EmailVerificationToken[]
+  passwordResetTokens    PasswordResetToken[]
+  passkeys               Passkey[]
+  webAuthnChallenges     WebAuthnChallenge[]
+}
+
+model EmailVerificationToken {
+  tokenHash  String   @id
+  email      String
+  businessName String?
+  userId     String?  @db.Uuid
+  expiresAt  DateTime
+  createdAt  DateTime @default(now())
+  consumedAt DateTime?
+  user       User?    @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([email])
+  @@index([expiresAt])
+}
+
+model PasswordResetToken {
+  tokenHash  String   @id
+  userId     String   @db.Uuid
+  expiresAt  DateTime
+  createdAt  DateTime @default(now())
+  consumedAt DateTime?
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([expiresAt])
+}
+
+model Passkey {
+  id           String    @id @default(uuid()) @db.Uuid
+  userId       String    @db.Uuid
+  credentialId String    @unique
+  publicKey    Bytes
+  counter      BigInt    @default(0)
+  transports   String[]  @default([])
+  label        String
+  createdAt    DateTime  @default(now())
+  lastUsedAt   DateTime?
+  user         User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+}
+
+enum WebAuthnChallengePurpose {
+  LOGIN
+  REGISTER
+}
+
+model WebAuthnChallenge {
+  id                 String                   @id @default(uuid()) @db.Uuid
+  challenge          String
+  purpose            WebAuthnChallengePurpose
+  preAuthSessionHash String
+  userId             String?                  @db.Uuid
+  createdAt          DateTime                 @default(now())
+  expiresAt          DateTime
+  consumedAt         DateTime?
+  user               User?                    @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([preAuthSessionHash, purpose])
+  @@index([expiresAt])
+  @@index([userId, purpose])
+}
+
+model AuthSession {
+  id             String    @id @default(uuid()) @db.Uuid
+  userId         String    @db.Uuid
+  activeTenantId String?   @db.Uuid
+  tokenHash      String    @unique
+  createdAt      DateTime  @default(now())
+  expiresAt      DateTime
+  revokedAt      DateTime?
+  user           User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  activeTenant   Tenant?   @relation("ActiveTenant", fields: [activeTenantId], references: [id], onDelete: SetNull)
+
+  @@index([userId])
+  @@index([expiresAt])
+  @@index([activeTenantId])
+}
+
+model AuthAttemptLimit {
+  key             String   @id
+  windowStartedAt DateTime
+  attempts        Int
+  updatedAt       DateTime @updatedAt
+
+  @@index([windowStartedAt])
+}
+
+model Membership {
+  userId   String         @db.Uuid
+  tenantId String         @db.Uuid
+  role     MembershipRole @default(VIEWER)
+  user     User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  tenant   Tenant         @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+
+  @@id([userId, tenantId])
+  @@index([tenantId])
+}
+
+model Form {
+  id              String        @id @default(uuid()) @db.Uuid
+  tenantId        String        @db.Uuid
+  slug            String
+  title           String
+  status          FormStatus    @default(DRAFT)
+  draftDefinition Json
+  createdAt       DateTime      @default(now())
+  updatedAt       DateTime      @updatedAt
+  tenant          Tenant        @relation(fields: [tenantId], references: [id], onDelete: Restrict)
+  versions        FormVersion[]
+  tags            NfcTag[]
+  responses       Response[]
+  activeForTenants Tenant[]     @relation("ActiveTenantForm")
+
+  @@unique([tenantId, id])
+  @@unique([tenantId, slug])
+  @@index([tenantId, updatedAt])
+}
+
+model FormVersion {
+  id            String     @id @default(uuid()) @db.Uuid
+  formId        String     @db.Uuid
+  versionNumber Int
+  definition    Json
+  publishedAt   DateTime   @default(now())
+  form          Form       @relation(fields: [formId], references: [id], onDelete: Restrict)
+  responses     Response[]
+
+  @@unique([formId, versionNumber])
+  @@unique([formId, id])
+}
+
+model NfcTag {
+  id        String     @id @default(uuid()) @db.Uuid
+  tenantId  String     @db.Uuid
+  formId    String     @db.Uuid
+  token     String     @unique
+  active    Boolean    @default(true)
+  createdAt DateTime   @default(now())
+  form      Form       @relation(fields: [tenantId, formId], references: [tenantId, id], onDelete: Restrict)
+  responses Response[]
+
+  @@unique([tenantId, id])
+}
+
+model Response {
+  id          String      @id @default(uuid()) @db.Uuid
+  tenantId    String      @db.Uuid
+  formId      String      @db.Uuid
+  versionId   String      @db.Uuid
+  tagId       String?     @db.Uuid
+  answers     Json
+  submittedAt DateTime    @default(now())
+  form        Form        @relation(fields: [tenantId, formId], references: [tenantId, id], onDelete: Restrict)
+  version     FormVersion @relation(fields: [formId, versionId], references: [formId, id], onDelete: Restrict)
+  tag         NfcTag?     @relation(fields: [tenantId, tagId], references: [tenantId, id], onDelete: Restrict)
+
+  @@index([tenantId, submittedAt])
+  @@index([tenantId, formId, submittedAt])
+}

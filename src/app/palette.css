@@ -1,0 +1,99 @@
+:root {
+  --ui-choice-ink: #47564b;
+  --ui-page-ground: #fafafa;
+  --ui-page-ink: #171717;
+  --ui-accent: #065f46;
+  --ui-accent-hover: #064e3b;
+  --ui-ink: #171c19;
+  --ui-muted: #626a64;
+  --ui-line: #dfe3dc;
+  --ui-ground: #f5f4ef;
+  --ui-surface: #fff;
+  --ui-selection: #c6e6d5;
+  --ui-selection-ink: #12392b;
+  --ui-account-ink: #445048;
+  --ui-input-line: #cbd3ca;
+  --ui-button-ink: #2f3b32;
+  --ui-control-hover: #edf2ec;
+  --ui-control-hover-line: #a9b7aa;
+  --ui-icon-ink: #526256;
+  --ui-delete-ground: #fff0ee;
+  --ui-delete-ink: #a52821;
+  --ui-label-ink: #343e36;
+  --ui-error-line: #bb5e51;
+  --ui-disabled-ground: #f6f7f3;
+  --ui-error-ground: #fff7f5;
+  --ui-error-border: #e9c6c0;
+  --ui-error-ink: #9d2c22;
+  --ui-success-ground: #edf7ef;
+  --ui-success-border: #bed7c3;
+  --ui-success-ink: #235a35;
+  --ui-badge-ground: #eeefeb;
+  --ui-badge-ink: #5b625b;
+  --ui-live-ground: #e5f2e9;
+  --ui-live-ink: #20613d;
+  --ui-empty-icon-ground: #edf2e9;
+  --ui-loading-ground: #e8eae3;
+  --ui-surface-hover: #f8faf6;
+  --ui-list-icon-ground: #f1f4ed;
+  --ui-list-icon-ink: #4e6957;
+  --ui-arrow-ink: #738176;
+  --ui-back-ink: #536058;
+  --ui-toolbar-ink: #69736b;
+  --ui-index-line: #d8dfd5;
+  --ui-index-ink: #536658;
+  --ui-secondary-ink: #47534a;
+  --ui-radio-line: #a5b5a7;
+  --ui-preview-ink: #667168;
+  --ui-preview-line: #d5dcd2;
+  --ui-toggle-ink: #626c64;
+  --ui-question-ink: #667668;
+  --ui-choice-line: #ccd5cb;
+  --ui-choice-hover: #f3f8f1;
+  --ui-choice-selected: #e3f1e6;
+  --ui-choice-icon: #c2dfcb;
+  --ui-field-error: #a52e23;
+  --ui-chart-grid: #e4e8e1;
+  --ui-scroll-thumb: #aebcb1;
+  --ui-scroll-track: #f4f6f0;
+  --ui-chart-track: #edf0e9;
+  --ui-chart-detractors: #b77962;
+  --ui-chart-passives: #b8a15e;
+  --ui-table-heading: #58645b;
+  --ui-answer-ink: #465149;
+  --ui-switch-line: #d8dfd3;
+  --ui-switch-ground: #eaece4;
+  --ui-switch-ink: #5d6b5f;
+  --ui-contrast-line: #727f70;
+  --ui-contrast-muted: #374439;
+  --ui-contrast-control-line: #52634f;
+  --ui-shadow: rgb(0 0 0 / 0.05);
+}
+
+@theme inline {
+  --color-ui-ground: var(--ui-ground);
+  --color-ui-ink: var(--ui-ink);
+  --color-ui-muted: var(--ui-muted);
+  --color-ui-line: var(--ui-line);
+  --color-ui-surface: var(--ui-surface);
+  --color-ui-surface-hover: var(--ui-surface-hover);
+  --color-ui-accent: var(--ui-accent);
+  --color-ui-accent-hover: var(--ui-accent-hover);
+  --color-ui-choice-hover: var(--ui-choice-hover);
+  --color-ui-error-ground: var(--ui-error-ground);
+  --color-ui-error-ink: var(--ui-error-ink);
+  --color-ui-success-ground: var(--ui-success-ground);
+  --color-ui-success-ink: var(--ui-success-ink);
+  --color-ui-label-ink: var(--ui-label-ink);
+  --color-ui-secondary-ink: var(--ui-secondary-ink);
+  --color-ui-input-line: var(--ui-input-line);
+  --shadow-ui-card: 0 1px 2px 0 var(--ui-shadow);
+}
+
+@media (prefers-contrast: more) {
+  .workspace-shell,
+  .public-survey-shell {
+    --ui-line: var(--ui-contrast-line);
+    --ui-muted: var(--ui-contrast-muted);
+  }
+}
